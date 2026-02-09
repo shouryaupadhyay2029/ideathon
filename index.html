@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel Scan - Graveyard of Scammers</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Custom Cursor with Corner Brackets -->
+    <div class="custom-cursor">
+        <div class="cursor-corner top-left"></div>
+        <div class="cursor-corner top-right"></div>
+        <div class="cursor-corner bottom-left"></div>
+        <div class="cursor-corner bottom-right"></div>
+    </div>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <div class="logo-container">
+                <i class="fas fa-shield-alt logo-icon"></i>
+                <span class="logo-text">SENTINEL SCAN</span>
+            </div>
+
+
+
+            <div class="header-icons">
+                <button class="icon-btn">Quick Access</button>
+                <button class="icon-btn"><i class="fas fa-search"></i></button>
+                <button class="icon-btn"><i class="fas fa-bell"></i></button>
+                <button class="icon-btn"><i class="fas fa-question-circle"></i></button>
+                <button class="icon-btn"><i class="fas fa-bars"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Section -->
+    <main class="main-content">
+        <div class="container">
+            <div class="hero-section">
+                <h1 class="main-title">SENTINEL SCAN</h1>
+                <p class="subtitle">GRAVEYARD OF SCAMMERS</p>
+
+                <div class="scan-container">
+                    <textarea id="messageInput" class="message-input" placeholder="Paste your suspicious message here..." rows="8"></textarea>
+                    <button id="scanBtn" class="scan-btn">
+                        <i class="fas fa-radar"></i>
+                        Scan Message
+                    </button>
+                </div>
+
+                <!-- Loading Indicator -->
+                <div id="loadingIndicator" class="loading-indicator">
+                    <div class="loading-content">
+                        <div class="loader"></div>
+                        <span>Scanning has started</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Features Grid -->
+            <div class="features-grid">
+                <div class="feature-card" data-feature="history">
+                    <div class="feature-icon">
+                        <i class="fas fa-history"></i>
+                    </div>
+                    <h3 class="feature-title">History</h3>
+                    <div class="feature-content">
+                        <h4>Scan History</h4>
+                        <p>Review your past scans and findings</p>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-feature="community">
+                    <div class="feature-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3 class="feature-title">Community</h3>
+                    <div class="feature-content">
+                        <h4>Community Reports</h4>
+                        <p>See what others have reported</p>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-feature="about">
+                    <div class="feature-icon">
+                        <i class="fas fa-info-circle"></i>
+                    </div>
+                    <h3 class="feature-title">About</h3>
+                    <div class="feature-content">
+                        <h4>About Sentinel</h4>
+                        <p>Learn more about this project and its creator</p>
+                    </div>
+                </div>
+
+                <div class="feature-card" data-feature="premium">
+                    <div class="feature-icon">
+                        <i class="fas fa-crown"></i>
+                    </div>
+                    <h3 class="feature-title">Premium</h3>
+                    <div class="feature-content">
+                        <h4>Go Pro</h4>
+                        <p>Unlock advanced features with Sentinel Pro</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Fullscreen Loading Modal -->
+    <div id="fullscreenLoader" class="fullscreen-loader">
+        <div class="fullscreen-loader-content">
+            <div class="glitch-container">
+                <i class="fas fa-shield-alt glitch-icon"></i>
+            </div>
+            <div class="scanning-animation">
+                <div class="scan-line"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="index.js"></script>
+</body>
+
+</html>
